@@ -119,11 +119,15 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=KalpeshSananse07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true)
+![GitHub stats and contribution streaks](assets/stats.svg)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KalpeshSananse07&theme=dark&hide_border=false&layout=compact)
+![Most used languages in public repositories](assets/languages.svg)
 
-![](https://streak-stats.demolab.com?user=KalpeshSananse07&theme=dark&hide_border=false)
+Automatically refreshed daily at approximately **06:23 UTC** using GitHub Actions.
+Repository and language stats cover public, non-fork repositories; language percentages
+are based on code bytes, not proficiency. Contributions and streaks cover the past year
+of the GitHub contribution calendar, with day boundaries in UTC.
+Manual refresh: **Actions → Update profile stats → Run workflow**.
 
 ---
 
