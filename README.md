@@ -114,23 +114,3 @@
 ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=for-the-badge&logo=sonarcloud&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![GitHub stats and contribution streaks](assets/stats.svg)
-
-![Most used languages in public repositories](assets/languages.svg)
-
-Automatically refreshed daily at approximately **06:23 UTC** using GitHub Actions.
-Repository and language stats cover public, non-fork repositories; language percentages
-are based on code bytes, not proficiency. Contributions and streaks cover the past year
-of the GitHub contribution calendar, with day boundaries in UTC.
-Manual refresh: **Actions → Update profile stats → Run workflow**.
-
----
-
-[![](https://visitcount.itsvg.in/api?id=KalpeshSananse07&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly maintained by Kalpesh Sananse -->
